@@ -1,0 +1,6 @@
+{
+  "name": "TSM Honda Studio",
+  "description": "Media pembelajaran interaktif Teknik Sepeda Motor kelas binaan Honda mencakup materi ajar, simulasi mekanik, lab maya, game edukasi pit-stop, dan kuis kompetensi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
